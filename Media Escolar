@@ -1,0 +1,87 @@
+  //Média aritmética
+  let materias = "logica de programação,matematica,Arquitetura de computadores,HTML e CSS."
+ let conversa = "Média sobre as minhas notas de 2026"
+    let logica = 6
+  let matematica = 10
+     let Arquitetura = 7
+        let  html = 8 
+       let mediaSubtotal =  (logica+matematica+Arquitetura+html)/4
+       let mediaEscolar = 6
+    //  eu passei nas materias?
+     let mediaLogica 
+         if (mediaEscolar>=logica) {
+            mediaLogica = "Passei na materia de logica de programação"
+
+         }
+          else {
+            mediaLogica = "Não passei na materia de logica de programação"
+          }
+          let mediaMatematica 
+            if (mediaEscolar<=matematica) {
+              mediaMatematica = "Passei na materia de matematica"
+            } else {
+              mediaMatematica = "Não passei na materia de matematica"
+            }
+            let mediaArquitetura 
+                if (mediaEscolar<=Arquitetura)  {
+                    mediaArquitetura = "Passei na materia de Arquitetura de computadores"
+                }
+                    else {
+                        mediaArquitetura = "Não passei na materia de Arquitetura de computadores"
+                    }
+            let mediaHtml 
+            if (mediaEscolar<=html) {
+                mediaHtml = "Passei na materia de HTML e CSS" 
+            }
+            else {
+                mediaHtml = "Não passei na materia de HTML e CSS"
+            }
+            //passei nelas de fato?
+              let mediaTotal 
+              if (mediaTotal === "Passei em todas as materias" || mediaTotal === "Infelizmente não passei em nada") {
+                mediaTotal ="Infelizmente tenho que estudar mais"
+              }
+              else {
+                mediaTotal = "EU PASSEI EM LOGICA E EM MATEMATICA"
+              }
+                let passeiEmtudo
+                 if (mediaTotal === "Para minha felicidade passei em tudo" && mediaLogica === "Obrigador Everson pelos ensinamentos") {
+                  passeiEmtudo = "Esta tudo bem na proxima eu recupero"
+                 }
+              else {
+                passeiEmtudo = "FINALMENTE DESCANSO AOS ESTUDOS"
+              }
+
+                 let resumo = `
+                 ====================
+                 
+                 MÉDIA ARITMETICA
+            
+                 =====================
+                 materias: ${materias}
+                  conversa: ${conversa}
+                  =====================
+                  logica: ${logica}
+                  matematica: ${matematica}
+                  Arquitetura: ${Arquitetura} 
+                 html: ${html}
+                 mediaSubtotal: ${mediaSubtotal}
+                mediaEscolar: ${mediaEscolar}
+                ============================
+                mediaLogica: ${mediaLogica}
+                mediaMatematica: ${mediaMatematica}
+                mediaArquitetura:  ${mediaArquitetura}
+                mediaHtml: ${mediaHtml}
+               =================================
+                mediaTotal: ${mediaTotal}
+                passeiEmtudo: ${passeiEmtudo}
+                 
+                `
+                console.log(resumo)
+              
+
+              
+
+
+
+
